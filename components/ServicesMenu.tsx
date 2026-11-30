@@ -26,28 +26,8 @@ type ServiceCategory = {
 
 const categories: readonly ServiceCategory[] = [
   {
-    id: "pedicure",
-    number: "01",
-    title: "Pedicure",
-    intro: "Five levels of foot and nail care, from a polished refresh to an extended relaxation ritual.",
-    image: "/image/services/pedicure.png?v=20261014",
-    imageAlt: "Relaxing professional pedicure care",
-    groups: [{
-      title: "Pedicure treatments",
-      note: "Regular polish included. Dazzle Dry +$10. Gel polish +$15 cash / +$15.38 card.",
-      items: [
-        { name: "No Color Pedicure", card: "$35.88", cash: "$35" },
-        { name: "Herbal Detox Premium Healing Session", duration: "75 mins", card: "$122", cash: "$119", details: ["Herbal detox and Himalayan pink salt soak", "Nail shaping and cuticle care", "Soothing scrub and clay mask with steam", "Collagen socks and 25-minute oil candle massage"] },
-        { name: "Cherry Blossom Treatment Pedicure", duration: "50 mins", card: "$81", cash: "$79", details: ["Cherry blossom bath bomb with soap flowers", "Nail shaping, cuticle and callus care", "Sea salt scrub and collagen mask", "Paraffin wax and 10-minute massage"] },
-        { name: "Golden Luxury Pedicure", duration: "60 mins", card: "$101.50", cash: "$99", details: ["Sea salt soak with citrus fruits", "Nail shaping, cuticle and callus care", "Golden sugar scrub and collagen mask", "Collagen socks, 15-minute massage and body butter gift"] },
-        { name: "Lavender Treatment Pedicure", duration: "40 mins", card: "$60.50", cash: "$59", details: ["Lavender Himalayan pink salt bath", "Nail shaping and cuticle care", "Lavender scrub and hot-towel mask", "Paraffin wax and 8-minute massage"] },
-        { name: "Sunshine Treatment Pedicure", duration: "30 mins", card: "$40", cash: "$39", details: ["Tropical sea salt bath with citrus fruits", "Nail shaping and cuticle care", "5-minute massage"] },
-      ],
-    }],
-  },
-  {
     id: "manicure",
-    number: "02",
+    number: "01",
     title: "Manicure",
     intro: "Thoughtful hand and nail care with massage, hydration, and polish options for every schedule.",
     image: "/image/services/maincure.png",
@@ -66,7 +46,7 @@ const categories: readonly ServiceCategory[] = [
   },
   {
     id: "artificial-nails",
-    number: "03",
+    number: "02",
     title: "Artificial Nails",
     intro: "Full sets and fill-ins with acrylic, builder gel, Gel-X, ombre, glitter, and custom design options.",
     image: "/image/services/articial.png",
@@ -103,7 +83,7 @@ const categories: readonly ServiceCategory[] = [
   },
   {
     id: "dipping-additional-services",
-    number: "04",
+    number: "03",
     title: "Dipping & Additional Services",
     intro: "Dipping options, polish changes, removals, and a simple menu created especially for younger guests.",
     image: "/image/services/dipping.png",
@@ -142,7 +122,7 @@ const categories: readonly ServiceCategory[] = [
   },
   {
     id: "facial-relaxing-services",
-    number: "05",
+    number: "04",
     title: "Facial Relaxing Services",
     intro: "Cleansing, exfoliation, hydration, massage, and targeted finishing steps for a refreshed complexion.",
     image: "/image/services/facial.png",
@@ -158,7 +138,7 @@ const categories: readonly ServiceCategory[] = [
   },
   {
     id: "waxing-services",
-    number: "06",
+    number: "05",
     title: "Waxing Services",
     intro: "Focused waxing services plus practical nail and massage add-ons to complete your appointment.",
     image: "/image/services/waxing.png",
@@ -188,6 +168,26 @@ const categories: readonly ServiceCategory[] = [
         ],
       },
     ],
+  },
+  {
+    id: "pedicure",
+    number: "06",
+    title: "Pedicure",
+    intro: "Five levels of foot and nail care, from a polished refresh to an extended relaxation ritual.",
+    image: "/image/services/pedicure.png?v=20261014",
+    imageAlt: "Relaxing professional pedicure care",
+    groups: [{
+      title: "Pedicure treatments",
+      note: "Regular polish included. Dazzle Dry +$10. Gel polish +$15 cash / +$15.38 card.",
+      items: [
+        { name: "No Color Pedicure", card: "$35.88", cash: "$35" },
+        { name: "Herbal Detox Premium Healing Session", duration: "75 mins", card: "$122", cash: "$119", details: ["Herbal detox and Himalayan pink salt soak", "Nail shaping and cuticle care", "Soothing scrub and clay mask with steam", "Collagen socks and 25-minute oil candle massage"] },
+        { name: "Cherry Blossom Treatment Pedicure", duration: "50 mins", card: "$81", cash: "$79", details: ["Cherry blossom bath bomb with soap flowers", "Nail shaping, cuticle and callus care", "Sea salt scrub and collagen mask", "Paraffin wax and 10-minute massage"] },
+        { name: "Golden Luxury Pedicure", duration: "60 mins", card: "$101.50", cash: "$99", details: ["Sea salt soak with citrus fruits", "Nail shaping, cuticle and callus care", "Golden sugar scrub and collagen mask", "Collagen socks, 15-minute massage and body butter gift"] },
+        { name: "Lavender Treatment Pedicure", duration: "40 mins", card: "$60.50", cash: "$59", details: ["Lavender Himalayan pink salt bath", "Nail shaping and cuticle care", "Lavender scrub and hot-towel mask", "Paraffin wax and 8-minute massage"] },
+        { name: "Sunshine Treatment Pedicure", duration: "30 mins", card: "$40", cash: "$39", details: ["Tropical sea salt bath with citrus fruits", "Nail shaping and cuticle care", "5-minute massage"] },
+      ],
+    }],
   },
 ] as const;
 

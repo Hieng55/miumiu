@@ -2,16 +2,8 @@ import Image from "next/image";
 
 const serviceCategories = [
   {
-    id: "pedicure",
-    number: "01",
-    title: "Pedicure",
-    description: "Signature spa pedicures created for comfort, renewal, and a beautifully polished finish.",
-    image: "/image/services/pedicure.png?v=20261014",
-    alt: "Relaxing professional pedicure care",
-  },
-  {
     id: "manicure",
-    number: "02",
+    number: "01",
     title: "Manicure",
     description: "Detailed hand and nail care with elegant finishes designed around your personal style.",
     image: "/image/services/maincure.png",
@@ -19,7 +11,7 @@ const serviceCategories = [
   },
   {
     id: "artificial-nails",
-    number: "03",
+    number: "02",
     title: "Artificial Nails",
     description: "Refined length, strength, and structure with modern enhancement techniques and finishes.",
     image: "/image/services/articial.png",
@@ -27,7 +19,7 @@ const serviceCategories = [
   },
   {
     id: "dipping-additional-services",
-    number: "04",
+    number: "03",
     title: "Dipping & Additional Services",
     description: "Dipping options and thoughtful finishing services for a complete, long-lasting result.",
     image: "/image/services/dipping.png",
@@ -35,7 +27,7 @@ const serviceCategories = [
   },
   {
     id: "facial-relaxing-services",
-    number: "05",
+    number: "04",
     title: "Facial Relaxing Services",
     description: "Restorative facial experiences designed to cleanse, hydrate, and leave your skin refreshed.",
     image: "/image/services/facial.png",
@@ -43,11 +35,19 @@ const serviceCategories = [
   },
   {
     id: "waxing-services",
-    number: "06",
+    number: "05",
     title: "Waxing Services",
     description: "Gentle, precise waxing care for a smooth finish and beautifully maintained appearance.",
     image: "/image/services/waxing.png",
     alt: "Professional beauty and waxing care",
+  },
+  {
+    id: "pedicure",
+    number: "06",
+    title: "Pedicure",
+    description: "Signature spa pedicures created for comfort, renewal, and a beautifully polished finish.",
+    image: "/image/services/pedicure.png?v=20261014",
+    alt: "Relaxing professional pedicure care",
   },
 ] as const;
 
