@@ -24,7 +24,7 @@ type ServiceCategory = {
   groups: readonly ServiceGroup[];
 };
 
-const categories: readonly ServiceCategory[] = [
+const sourceCategories: readonly ServiceCategory[] = [
   {
     id: "manicure",
     number: "01",
@@ -36,7 +36,7 @@ const categories: readonly ServiceCategory[] = [
       title: "Manicure treatments",
       note: "Regular polish included. Dazzle Dry +$10. Gel polish +$15.",
       items: [
-        { name: "Manicure", card: "$27.68", cash: "$27" },
+        { name: "Natural Finish Manicure", card: "$27.68", cash: "$27" },
         { name: "Rose Premium Manicure", duration: "60 mins", card: "$82", cash: "$80", details: ["Rose Himalayan salt soak with flowers and citrus", "Nail shaping, cuticle care and sugar scrub", "15-minute hand, neck and shoulder massage", "Collagen gloves and hand mask"] },
         { name: "Cherry Blossom Deluxe Manicure", duration: "50 mins", card: "$61.50", cash: "$60", details: ["Himalayan pink sea salt with citrus", "Nail shaping, cuticle care and sugar scrub", "10-minute hand, neck and shoulder massage", "Collagen moisturizing gloves"] },
         { name: "Lavender Deluxe Manicure", duration: "40 mins", card: "$46.10", cash: "$45", details: ["Lavender Himalayan pink salt bath", "Nail shaping and cuticle care", "8-minute hand, neck and shoulder massage", "Paraffin hand wax"] },
@@ -180,7 +180,7 @@ const categories: readonly ServiceCategory[] = [
       title: "Pedicure treatments",
       note: "Regular polish included. Dazzle Dry +$10. Gel polish +$15 cash / +$15.38 card.",
       items: [
-        { name: "No Color Pedicure", card: "$35.88", cash: "$35" },
+        { name: "Natural Finish Pedicure", card: "$35.88", cash: "$35" },
         { name: "Herbal Detox Premium Healing Session", duration: "75 mins", card: "$122", cash: "$119", details: ["Herbal detox and Himalayan pink salt soak", "Nail shaping and cuticle care", "Soothing scrub and clay mask with steam", "Collagen socks and 25-minute oil candle massage"] },
         { name: "Cherry Blossom Treatment Pedicure", duration: "50 mins", card: "$81", cash: "$79", details: ["Cherry blossom bath bomb with soap flowers", "Nail shaping, cuticle and callus care", "Sea salt scrub and collagen mask", "Paraffin wax and 10-minute massage"] },
         { name: "Golden Luxury Pedicure", duration: "60 mins", card: "$101.50", cash: "$99", details: ["Sea salt soak with citrus fruits", "Nail shaping, cuticle and callus care", "Golden sugar scrub and collagen mask", "Collagen socks, 15-minute massage and body butter gift"] },
@@ -190,6 +190,52 @@ const categories: readonly ServiceCategory[] = [
     }],
   },
 ] as const;
+
+const [manicure, artificialNails, dippingAndAdditional, facial, waxing, pedicure] = sourceCategories;
+
+const groupedCategories: readonly ServiceCategory[] = [
+  { ...pedicure, number: "01" },
+  { ...manicure, number: "02" },
+  {
+    ...artificialNails,
+    number: "03",
+    intro: "Full sets, fill-ins, and dipping options with acrylic, builder gel, Gel-X, ombre, glitter, and custom designs.",
+    groups: [...artificialNails.groups, dippingAndAdditional.groups[0]],
+  },
+  {
+    ...waxing,
+    number: "04",
+    intro: "Focused waxing services for a smooth, carefully finished result.",
+    groups: [waxing.groups[0]],
+  },
+  { ...facial, number: "05" },
+  {
+    id: "additional-services",
+    number: "06",
+    title: "Additional Services",
+    intro: "Polish changes, removals, appointment add-ons, and services created especially for younger guests.",
+    image: "/image/services/dipping.png",
+    imageAlt: "Additional nail and beauty services",
+    groups: [
+      dippingAndAdditional.groups[1],
+      { ...waxing.groups[1], title: "Add-on services" },
+      dippingAndAdditional.groups[2],
+    ],
+  },
+];
+
+const getNumericPrice = (price: string) => {
+  const value = price.match(/\d+(?:\.\d+)?/);
+  return value ? Number(value[0]) : Number.NEGATIVE_INFINITY;
+};
+
+const categories: readonly ServiceCategory[] = groupedCategories.map((category) => ({
+  ...category,
+  groups: category.groups.map((group) => ({
+    ...group,
+    items: [...group.items].sort((first, second) => getNumericPrice(second.card) - getNumericPrice(first.card)),
+  })),
+}));
 
 const complimentaryDrinks = [
   {
@@ -233,11 +279,6 @@ export default function ServicesMenu() {
           {categories.map((category) => <a href={`#${category.id}`} key={category.id}>{category.title}</a>)}
         </nav>
       </section>
-
-      <div className="services-menu__notice">
-        <span>Pricing note</span>
-        <p>Card prices include a 2.5% processing fee. Prices marked with “+” may vary by length, shape, design, and custom work.</p>
-      </div>
 
       <div className="services-menu__categories">
         {categories.map((category) => (
@@ -330,6 +371,11 @@ export default function ServicesMenu() {
         <div><p>Need help choosing?</p><h2>Let us plan your next visit.</h2><span>Call our team and we will help you select the service that best fits the result you want.</span></div>
         <a href="tel:+16507396575">Call (650) 739-6575</a>
       </section>
+
+      <div className="services-menu__notice">
+        <span>Pricing note</span>
+        <p>Card prices include a 2.5% processing fee. Prices marked with “+” may vary by length, shape, design, and custom work.</p>
+      </div>
     </main>
   );
 }

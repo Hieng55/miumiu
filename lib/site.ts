@@ -108,9 +108,15 @@ export const homeStructuredData = {
         },
         {
           "@type": "OpeningHoursSpecification",
-          dayOfWeek: ["Friday", "Saturday", "Sunday"],
+          dayOfWeek: ["Friday", "Saturday"],
           opens: "09:00",
           closes: "19:00",
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          dayOfWeek: "Sunday",
+          opens: "09:00",
+          closes: "17:00",
         },
       ],
       sameAs: siteConfig.sameAs,

@@ -4640,6 +4640,10 @@ a {
   line-height: 1.6;
 }
 
+.services-menu__cta + .services-menu__notice {
+  margin-top: 24px;
+}
+
 .services-menu__categories {
   width: min(1240px, calc(100% - 96px));
   margin: 0 auto;
