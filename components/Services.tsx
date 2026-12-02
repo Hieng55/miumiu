@@ -22,7 +22,7 @@ const serviceCategories = [
     number: "03",
     title: "Artificial Nails",
     description: "Refined length, strength, and structure, including acrylic, builder gel, Gel-X, and dipping.",
-    image: "/image/services/articial.png",
+    image: "/image/services/artificial-nails.jpg",
     alt: "Luxury artificial nail design",
   },
   {

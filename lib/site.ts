@@ -15,7 +15,7 @@ export const siteConfig = {
     addressCountry: "US",
   },
   logo: "/image/logo-miu-miu.webp",
-  socialImage: "/image/services/articial.png",
+  socialImage: "/image/services/artificial-nails.jpg",
   sameAs: [
     "https://www.facebook.com/miumiunaildesign/",
     "https://www.instagram.com/miumiunaildesign/",

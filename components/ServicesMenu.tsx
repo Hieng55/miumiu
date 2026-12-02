@@ -49,7 +49,7 @@ const sourceCategories: readonly ServiceCategory[] = [
     number: "02",
     title: "Artificial Nails",
     intro: "Full sets and fill-ins with acrylic, builder gel, Gel-X, ombre, glitter, and custom design options.",
-    image: "/image/services/articial.png",
+    image: "/image/services/artificial-nails.jpg",
     imageAlt: "Luxury artificial nail design",
     groups: [
       {
