@@ -132,7 +132,7 @@ const sourceCategories: readonly ServiceCategory[] = [
       items: [
         { name: "Deep Cleanse", duration: "60 mins", card: "$112.75", cash: "$110", details: ["Deep cleanse and gentle exfoliation", "Light extractions and facial massage", "Cooling and soothing hydro jelly mask", "LED therapy, moisturizer and SPF"] },
         { name: "Signature Facial", duration: "45 mins", card: "$82", cash: "$80", details: ["Double cleanse and exfoliation", "Steam and light extractions", "Facial massage and moisturizing mask", "Moisturizer and SPF"] },
-        { name: "Glow and Hydrate", duration: "60 mins", card: "$92.25", cash: "$90", details: ["Deep cleanse", "Gentle exfoliation", "Light extractions", "Facial massage", "Instant cooling and soothing hydro jelly mask", "LED therapy", "Moisturizer", "SPF"] },
+        { name: "Glow and Hydrate", duration: "50 mins", card: "$92.25", cash: "$90", details: ["Deep cleanse", "Gentle exfoliation", "Light extractions", "Facial massage", "Instant cooling and soothing hydro jelly mask", "LED therapy", "Moisturizer", "SPF"] },
       ],
     }],
   },
@@ -159,8 +159,8 @@ const sourceCategories: readonly ServiceCategory[] = [
       {
         title: "Add-ons",
         items: [
-          { name: "10 Min Massage", card: "$15.38", cash: "$15" },
-          { name: "20 Min Massage", card: "$30.75", cash: "$30" },
+          { name: "10 Min Massage", duration: "10 mins", card: "$15.38", cash: "$15" },
+          { name: "20 Min Massage", duration: "20 mins", card: "$30.75", cash: "$30" },
           { name: "Acrylic / Dipping / Gel-X Take-Off", card: "+$10.25", cash: "+$10" },
           { name: "Cuticle Care", card: "+$10.25", cash: "+$10" },
           { name: "Shape & Length", card: "Varies", cash: "Varies" },
