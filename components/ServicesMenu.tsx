@@ -1,4 +1,5 @@
 import Image from "next/image";
+import GroupExperienceSection from "./GroupExperienceSection";
 
 type ServiceItem = {
   name: string;
@@ -271,6 +272,8 @@ export default function ServicesMenu() {
           {categories.map((category) => <a href={`#${category.id}`} key={category.id}>{category.title}</a>)}
         </nav>
       </section>
+
+      <GroupExperienceSection />
 
       <div className="services-menu__categories">
         {categories.map((category) => (
