@@ -4903,6 +4903,19 @@ a {
   transform: rotate(45deg);
 }
 
+.services-menu__best-for {
+  margin: 18px 0 0;
+  color: var(--brown);
+  font-family: var(--font-jost), sans-serif;
+  font-size: 14px;
+  line-height: 1.55;
+}
+
+.services-menu__best-for b {
+  color: var(--gold);
+  font-weight: 600;
+}
+
 .services-menu__group-note {
   margin: 18px 0 0;
   padding: 16px 18px;

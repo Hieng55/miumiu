@@ -6,6 +6,7 @@ type ServiceItem = {
   card: string;
   cash: string;
   details?: readonly string[];
+  bestFor?: string;
 };
 
 type ServiceGroup = {
@@ -36,11 +37,11 @@ const sourceCategories: readonly ServiceCategory[] = [
       title: "Manicure treatments",
       note: "Regular polish included. Dazzle Dry +$10. Gel polish +$15.",
       items: [
-        { name: "Natural Finish Manicure", card: "$27.68", cash: "$27" },
-        { name: "Rose Premium Manicure", duration: "60 mins", card: "$82", cash: "$80", details: ["Rose Himalayan salt soak with flowers and citrus", "Nail shaping, cuticle care and sugar scrub", "15-minute hand, neck and shoulder massage", "Collagen gloves and hand mask"] },
-        { name: "Cherry Blossom Deluxe Manicure", duration: "50 mins", card: "$61.50", cash: "$60", details: ["Himalayan pink sea salt with citrus", "Nail shaping, cuticle care and sugar scrub", "10-minute hand, neck and shoulder massage", "Collagen moisturizing gloves"] },
-        { name: "Lavender Deluxe Manicure", duration: "40 mins", card: "$46.10", cash: "$45", details: ["Lavender Himalayan pink salt bath", "Nail shaping and cuticle care", "8-minute hand, neck and shoulder massage", "Paraffin hand wax"] },
-        { name: "Sunshine Classic Manicure", duration: "30 mins", card: "$32.80", cash: "$32", details: ["Nail shaping and cuticle care", "5-minute hand massage with hand cream"] },
+        { name: "Rose Premium Manicure", duration: "60 mins", card: "$82", cash: "$80", details: ["Rose Himalayan pink sea salt soak with rose flowers and citrus fruits", "Nail shaping and cuticle care", "Sugar scrub", "15-minute massage with organic cream", "Vegan collagen-infused moisturizing gloves with argan oil", "Collagen hand mask"] },
+        { name: "Cherry Blossom Deluxe Manicure", duration: "50 mins", card: "$61.50", cash: "$60", details: ["Himalayan pink sea salt with citrus fruits", "Nail shaping and cuticle care", "Sugar scrub", "10-minute massage with organic cream", "Vegan collagen-infused moisturizing gloves with argan oil"] },
+        { name: "Lavender Deluxe Manicure", duration: "40 mins", card: "$46.10", cash: "$45", details: ["Lavender Himalayan pink salt bath", "Nail shaping and cuticle care", "8-minute massage with organic cream", "Paraffin hand wax"] },
+        { name: "Sunshine Classic Manicure", duration: "30 mins", card: "$32.80", cash: "$32", details: ["Nail shaping and cuticle care", "5-minute massage with organic cream"] },
+        { name: "Natural Finesse Manicure", duration: "20 mins", card: "$27.68", cash: "$27", details: ["Nail shaping and cuticle care", "3-minute massage with organic cream"] },
       ],
     }],
   },
@@ -55,13 +56,13 @@ const sourceCategories: readonly ServiceCategory[] = [
       {
         title: "Full set",
         items: [
-          { name: "Color Acrylic", card: "$66.60+", cash: "$65+" },
+          { name: "Color Acrylic", card: "$71.75+", cash: "$70+" },
           { name: "Color Acrylic + Design", card: "$71.75+", cash: "$70+" },
           { name: "Ombre / Glitter / Pink & White", card: "$71.75+", cash: "$70+" },
           { name: "Ombre / Glitter / Pink & White + Design", card: "$71.75+", cash: "$70+" },
           { name: "Gel Builder", card: "$71.75+", cash: "$70+" },
           { name: "Gel Builder + Design", card: "$71.75+", cash: "$70+" },
-          { name: "Gel-X", card: "$66.60+", cash: "$65+" },
+          { name: "Gel-X", card: "$71.75+", cash: "$70+" },
           { name: "Gel-X + Design", card: "$71.75+", cash: "$70+" },
         ],
       },
@@ -74,9 +75,9 @@ const sourceCategories: readonly ServiceCategory[] = [
           { name: "Gel Acrylic", card: "$56.38+", cash: "$55+" },
           { name: "Ombre / Glitter / Pink & White", card: "$71.75+", cash: "$70+" },
           { name: "Ombre / Glitter / Pink & White + Design", card: "$71.75+", cash: "$70+" },
-          { name: "Gel Builder", card: "$61.50+", cash: "$60+" },
+          { name: "Gel Builder", card: "$66.60+", cash: "$65+" },
           { name: "Gel Builder + Design", card: "$61.50+", cash: "$60+" },
-          { name: "Gel-X", card: "$61.50+", cash: "$60+" },
+          { name: "Gel-X", card: "$66.60+", cash: "$65+" },
         ],
       },
     ],
@@ -93,7 +94,7 @@ const sourceCategories: readonly ServiceCategory[] = [
         title: "Dipping",
         items: [
           { name: "Dipping on Fake Nail", card: "$66.63", cash: "$65" },
-          { name: "Dipping on Fake Nail + Design", card: "$76.88+", cash: "$75+" },
+          { name: "Dipping on Fake Nail + Design", card: "$75.88", cash: "$75+" },
           { name: "Dipping on Natural Nail", card: "$61.50", cash: "$60" },
           { name: "Dipping on Natural Nail + Design", card: "$71.75+", cash: "$70+" },
         ],
@@ -130,9 +131,9 @@ const sourceCategories: readonly ServiceCategory[] = [
     groups: [{
       title: "Facial treatments",
       items: [
-        { name: "Deep Cleanse", duration: "60 mins", card: "$112.75", cash: "$110", details: ["Deep cleanse and gentle exfoliation", "Light extractions and facial massage", "Cooling and soothing hydro jelly mask", "LED therapy, moisturizer and SPF"] },
-        { name: "Signature Facial", duration: "45 mins", card: "$82", cash: "$80", details: ["Double cleanse and exfoliation", "Steam and light extractions", "Facial massage and moisturizing mask", "Moisturizer and SPF"] },
-        { name: "Glow and Hydrate", duration: "50 mins", card: "$92.25", cash: "$90", details: ["Deep cleanse", "Gentle exfoliation", "Light extractions", "Facial massage", "Instant cooling and soothing hydro jelly mask", "LED therapy", "Moisturizer", "SPF"] },
+        { name: "Deep Pore Cleansing", duration: "60 mins", card: "$112.75", cash: "$110", details: ["Skin analysis", "Double cleanse", "Deep pore exfoliation", "Facial steam", "Targeted extractions", "Purifying mask", "LED light therapy", "Cooling & soothing hydro jelly mask", "Moisturizer", "SPF"], bestFor: "Oily skin, blackheads, and congested pores." },
+        { name: "Signature Facial", duration: "50 mins", card: "$82", cash: "$80", details: ["Skin analysis", "Double cleanse", "Exfoliation", "Facial steam", "Light extractions (as needed)", "Face, neck & shoulder massage", "Customized facial mask", "Moisturizer", "SPF"], bestFor: "Routine skincare, combination skin, and relaxation." },
+        { name: "Glow & Hydrate", duration: "50 mins", card: "$61.50", cash: "$60", details: ["Gentle cleanse", "Gentle exfoliation", "Hydrating serum", "Relaxing facial massage", "Hydrating mask", "Moisturizer", "SPF"], bestFor: "Dry, dehydrated, and dull-looking skin." },
       ],
     }],
   },
@@ -151,7 +152,7 @@ const sourceCategories: readonly ServiceCategory[] = [
           { name: "Lips", card: "$15.38+", cash: "$15+" },
           { name: "Under Arms", card: "$20.50+", cash: "$20+" },
           { name: "Chin", card: "$15.38+", cash: "$15+" },
-          { name: "Legs", card: "$61.50+", cash: "$60+" },
+          { name: "Legs", card: "$60.50+", cash: "$60+" },
           { name: "Upper Legs", card: "$35.88+", cash: "$35+" },
           { name: "Lower Legs", card: "$30.75+", cash: "$30+" },
         ],
@@ -159,12 +160,14 @@ const sourceCategories: readonly ServiceCategory[] = [
       {
         title: "Add-ons",
         items: [
-          { name: "10 Min Massage", duration: "10 mins", card: "$15.38", cash: "$15" },
-          { name: "20 Min Massage", duration: "20 mins", card: "$30.75", cash: "$30" },
-          { name: "Acrylic / Dipping / Gel-X Take-Off", card: "+$10.25", cash: "+$10" },
-          { name: "Cuticle Care", card: "+$10.25", cash: "+$10" },
-          { name: "Shape & Length", card: "Varies", cash: "Varies" },
-          { name: "Dazzle Dry Polish", card: "+$10.25", cash: "+$10" },
+          { name: "10 Min Massage Feet", card: "$15.38", cash: "$15" },
+          { name: "20 Min Massage Feet", card: "$30.75", cash: "$30" },
+          { name: "Acrylic / Dipping / Gel-X Take-Off", card: "$10.25+", cash: "$10+" },
+          { name: "Cuticle Care", card: "$10.25", cash: "$10+" },
+          { name: "Shape & Length", card: "++", cash: "++" },
+          { name: "Acrylic / Dipping / Gel-X Take-Off", card: "$10.25+", cash: "$10+" },
+          { name: "Cuticle Care", card: "$10.25+", cash: "$10+" },
+          { name: "Dazzle Dry Polish", card: "$10.25+", cash: "$10+" },
         ],
       },
     ],
@@ -180,12 +183,12 @@ const sourceCategories: readonly ServiceCategory[] = [
       title: "Pedicure treatments",
       note: "Regular polish included. Dazzle Dry +$10. Gel polish +$15 cash / +$15.38 card.",
       items: [
-        { name: "Natural Finish Pedicure", card: "$35.88", cash: "$35" },
-        { name: "Herbal Detox Premium Healing Session", duration: "75 mins", card: "$122", cash: "$119", details: ["Herbal detox and Himalayan pink salt soak", "Nail shaping and cuticle care", "Soothing scrub and clay mask with steam", "Collagen socks and 25-minute oil candle massage"] },
-        { name: "Cherry Blossom Treatment Pedicure", duration: "50 mins", card: "$81", cash: "$79", details: ["Cherry blossom bath bomb with soap flowers", "Nail shaping, cuticle and callus care", "Sea salt scrub and collagen mask", "Paraffin wax and 10-minute massage"] },
-        { name: "Golden Luxury Pedicure", duration: "60 mins", card: "$101.50", cash: "$99", details: ["Sea salt soak with citrus fruits", "Nail shaping, cuticle and callus care", "Golden sugar scrub and collagen mask", "Collagen socks, 15-minute massage and body butter gift"] },
-        { name: "Lavender Treatment Pedicure", duration: "40 mins", card: "$60.50", cash: "$59", details: ["Lavender Himalayan pink salt bath", "Nail shaping and cuticle care", "Lavender scrub and hot-towel mask", "Paraffin wax and 8-minute massage"] },
+        { name: "Golden Luxury Pedicure", duration: "60 mins", card: "$101.50", cash: "$99", details: ["Sea salt soak with citrus fruits", "Nail shaping and cuticle care", "Callus treatment", "Golden sugar scrub and golden collagen mask with a hot towel wrap", "Vegan collagen-infused moisturizing socks with argan oil", "15-minute massage with golden serum oil", "Gift: Golden body butter"] },
+        { name: "Herbal Detox Premium Healing Session", duration: "75 mins", card: "$122", cash: "$119", details: ["Herbal detox foot soak to help remove toxins", "Dry cracked feet care", "Dispel cold, remove dampness", "Warm neck pillow", "Nail shaping and cuticle care", "Herbal Himalayan pink salt soak", "Himalayan soothing scrub", "Clay mask with a hot towel wrap and soothing steam infusion", "Vegan collagen-infused moisturizing socks with argan oil", "25-minute massage with oil candle"] },
+        { name: "Lavender Treatment Pedicure", duration: "40 mins", card: "$60.50", cash: "$59", details: ["Lavender Himalayan pink salt bath with lavender flowers", "Nail shaping and cuticle care", "Lavender sugar scrub and lavender mask with a hot towel wrap", "Paraffin wax", "8-minute massage"] },
+        { name: "Cherry Blossom Treatment Pedicure", duration: "50 mins", card: "$81", cash: "$79", details: ["Cherry blossom bath bomb with soap flowers", "Nail shaping and cuticle care", "Callus treatment", "Sea salt scrub and collagen mask with a hot towel wrap", "Paraffin wax", "10-minute cherry-scented massage"] },
         { name: "Sunshine Treatment Pedicure", duration: "30 mins", card: "$40", cash: "$39", details: ["Tropical sea salt bath with citrus fruits", "Nail shaping and cuticle care", "5-minute massage"] },
+        { name: "Natural Finesse Pedicure", duration: "25 mins", card: "$35.88", cash: "$35", details: ["Tropical sea salt bath with citrus fruits", "Nail shaping and cuticle care", "3-minute massage"] },
       ],
     }],
   },
@@ -224,18 +227,7 @@ const groupedCategories: readonly ServiceCategory[] = [
   },
 ];
 
-const getNumericPrice = (price: string) => {
-  const value = price.match(/\d+(?:\.\d+)?/);
-  return value ? Number(value[0]) : Number.NEGATIVE_INFINITY;
-};
-
-const categories: readonly ServiceCategory[] = groupedCategories.map((category) => ({
-  ...category,
-  groups: category.groups.map((group) => ({
-    ...group,
-    items: [...group.items].sort((first, second) => getNumericPrice(second.card) - getNumericPrice(first.card)),
-  })),
-}));
+const categories: readonly ServiceCategory[] = groupedCategories;
 
 const complimentaryDrinks = [
   {
@@ -322,8 +314,8 @@ export default function ServicesMenu() {
                     <h3>{group.title}</h3>
                   </div>
                   <div className="services-menu__items">
-                    {group.items.map((item) => (
-                      <div className={`services-menu__item${item.details ? " has-details" : ""}`} key={`${group.title}-${item.name}`}>
+                    {group.items.map((item, itemIndex) => (
+                      <div className={`services-menu__item${item.details ? " has-details" : ""}`} key={`${group.title}-${item.name}-${itemIndex}`}>
                         <div className="services-menu__item-line">
                           <div><h4>{item.name}</h4>{item.duration && <small>{item.duration}</small>}</div>
                           <div className="services-menu__prices">
@@ -332,6 +324,7 @@ export default function ServicesMenu() {
                           </div>
                         </div>
                         {item.details && <ul>{item.details.map((detail) => <li key={detail}>{detail}</li>)}</ul>}
+                        {item.bestFor && <p className="services-menu__best-for"><b>Best for:</b> {item.bestFor}</p>}
                       </div>
                     ))}
                   </div>
@@ -349,7 +342,7 @@ export default function ServicesMenu() {
             <p>Included with your visit</p>
             <h2 id="complimentary-drinks-title">Complimentary <em>Drinks</em></h2>
           </div>
-          <span>Sit back, relax, and enjoy a refreshment selected to make your salon experience feel even more special.</span>
+          <span>We also accept private group bookings for birthdays, bridal parties, corporate events, and other special occasions. Contact us for group reservations.</span>
         </header>
 
         <div className="complimentary-drinks__list">
