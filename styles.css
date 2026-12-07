@@ -3552,6 +3552,12 @@ a {
   color: var(--brown);
 }
 
+.contact__button--outline > span {
+  color: var(--gold);
+  font-size: 11px;
+  letter-spacing: 0.06em;
+}
+
 .contact__button:hover,
 .contact__button:focus-visible {
   border-color: var(--gold);

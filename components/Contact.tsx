@@ -1,4 +1,10 @@
-export default function Contact({ headingLevel = "h2" }: { headingLevel?: "h1" | "h2" }) {
+export default function Contact({
+  headingLevel = "h2",
+  showCallNow = false,
+}: {
+  headingLevel?: "h1" | "h2";
+  showCallNow?: boolean;
+}) {
   const Heading = headingLevel;
 
   return (
@@ -52,6 +58,11 @@ export default function Contact({ headingLevel = "h2" }: { headingLevel?: "h1" |
 
           <div className="contact__actions">
             <a className="contact__button" href="https://www.lldtek.org/salon/appt/UTBGZk1USTBOVFU9">Book an appointment <span>→</span></a>
+            {showCallNow && (
+              <a className="contact__button contact__button--outline" href="tel:+16507396575">
+                Call now <span aria-hidden="true">(650) 739-6575</span>
+              </a>
+            )}
           </div>
 
           <div className="contact__social">

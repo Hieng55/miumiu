@@ -9,5 +9,5 @@ export const metadata = createPageMetadata({
 });
 
 export default function ContactPage() {
-  return <main id="main-content"><Contact headingLevel="h1" /></main>;
+  return <main id="main-content"><Contact headingLevel="h1" showCallNow /></main>;
 }
