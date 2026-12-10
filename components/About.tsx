@@ -133,7 +133,7 @@ export default function About({
                     className={isToday ? "is-today" : undefined}
                     key={day}
                   >
-                    <dt>{day}{isToday && <small>Today</small>}</dt>
+                    <dt>{day}</dt>
                     <dd>{time}</dd>
                   </div>
                 );
