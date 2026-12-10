@@ -5,8 +5,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import type { CSSProperties } from "react";
-import { CalendarDays, House, Images, Menu, Phone, Sparkles, X } from "lucide-react";
-import { Facebook, Instagram, Yelp } from "@thesvg/react";
+import { CalendarDays, House, Menu, Phone, Sparkles, X } from "lucide-react";
 
 type NavItem = {
   label: string;
@@ -18,7 +17,6 @@ const primaryLinks: NavItem[] = [
   { label: "Home", href: "/" },
   { label: "About us", href: "/about" },
   { label: "Services", href: "/services" },
-  { label: "Gallery", href: "/gallery" },
   { label: "Gift Cards", href: "/gift-cards" },
 ];
 
@@ -36,7 +34,6 @@ const mobileLinks: NavItem[] = [
   { label: "Services", href: "/services" },
   { label: "Gift Cards", href: "/gift-cards" },
   { label: "Booking", href: "https://www.lldtek.org/salon/appt/UTBGZk1USTBOVFU9" },
-  { label: "Gallery", href: "/gallery" },
   { label: "Contact us", href: "/contact" },
   { label: "Policy", href: "/policy" },
 ];
@@ -45,7 +42,6 @@ const appLinks = [
   { label: "Home", href: "/", icon: "home" },
   { label: "Services", href: "/services", icon: "services" },
   { label: "Book", href: "https://www.lldtek.org/salon/appt/UTBGZk1USTBOVFU9", icon: "book", featured: true },
-  { label: "Gallery", href: "/gallery", icon: "gallery" },
   { label: "Contact", href: "/contact", icon: "contact" },
 ] as const;
 
@@ -56,9 +52,7 @@ function AppNavIcon({ name }: { name: (typeof appLinks)[number]["icon"] }) {
       ? Sparkles
       : name === "book"
         ? CalendarDays
-        : name === "gallery"
-          ? Images
-          : Phone;
+        : Phone;
 
   return <Icon aria-hidden="true" strokeWidth={1.7} />;
 }
@@ -130,12 +124,12 @@ export default function Header() {
           ))}
         </nav>
 
-        <Link className="brand" href="/" aria-label="Miu Miu Nail Design home">
+        <Link className="brand" href="/" aria-label="Menlona Nail Design home">
           <Image
-              src="/image/logo-miu-miu.webp"
-            alt="Miu Miu Nail Design"
-            width={800}
-            height={751}
+              src="/image/logo-menlona.png"
+            alt="Menlona Nail Design"
+            width={728}
+            height={778}
             priority
           />
         </Link>
@@ -194,35 +188,6 @@ export default function Header() {
             <br />
             Menlo Park, CA 94025
           </span>
-          <nav className="social-links" aria-label="Social media">
-            <a
-              href="https://www.facebook.com/miumiunaildesign/"
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="Facebook"
-            >
-              <Facebook variant="mono" aria-hidden="true" />
-              <span className="social-links__label">Facebook</span>
-            </a>
-            <a
-              href="https://www.instagram.com/miumiunaildesign/"
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="Instagram"
-            >
-              <Instagram variant="mono" aria-hidden="true" />
-              <span className="social-links__label">Instagram</span>
-            </a>
-            <a
-              href="https://www.yelp.com/biz/miu-miu-nail-design-menlo-park-2"
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="Yelp"
-            >
-              <Yelp variant="mono" aria-hidden="true" />
-              <span className="social-links__label">Yelp</span>
-            </a>
-          </nav>
         </div>
       </div>
 

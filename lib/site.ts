@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const siteConfig = {
-  name: "Miu Miu Nail Design",
+  name: "Menlona Nail Design",
   url: "https://miumiunaildesign.com",
   description:
     "A welcoming nail and beauty salon in Menlo Park offering manicures, pedicures, nail enhancements, facials, and waxing services.",
@@ -14,13 +14,8 @@ export const siteConfig = {
     postalCode: "94025",
     addressCountry: "US",
   },
-  logo: "/image/logo-miu-miu.webp",
+  logo: "/image/logo-menlona.png",
   socialImage: "/image/services/artificial-nails.jpg",
-  sameAs: [
-    "https://www.facebook.com/miumiunaildesign/",
-    "https://www.instagram.com/miumiunaildesign/",
-    "https://www.yelp.com/biz/miu-miu-nail-design-menlo-park-2",
-  ],
 } as const;
 
 export const searchRobots: Metadata["robots"] = {
@@ -61,7 +56,7 @@ export function createPageMetadata({
       images: [
         {
           url: siteConfig.socialImage,
-          alt: "A manicure created at Miu Miu Nail Design",
+          alt: "A manicure created at Menlona Nail Design",
         },
       ],
     },
@@ -119,7 +114,6 @@ export const homeStructuredData = {
           closes: "17:00",
         },
       ],
-      sameAs: siteConfig.sameAs,
     },
   ],
 };

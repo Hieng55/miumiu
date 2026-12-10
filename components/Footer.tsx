@@ -6,7 +6,6 @@ const footerLinks = [
   { label: "Our Team", href: "/our-team" },
   { label: "Services", href: "/services" },
   { label: "Gift Cards", href: "/gift-cards" },
-  { label: "Gallery", href: "/gallery" },
   { label: "Contact us", href: "/contact" },
   { label: "Salon policy", href: "/policy" },
 ];
@@ -34,12 +33,12 @@ export default function Footer() {
 
         <div className="footer__content">
           <div className="footer__brand">
-            <a href="/" aria-label="Miu Miu Nail Design home">
+            <a href="/" aria-label="Menlona Nail Design home">
               <Image
-            src="/image/logo-miu-miu.webp"
-                alt="Miu Miu Nail Design"
-                width={800}
-                height={751}
+            src="/image/logo-menlona.png"
+                alt="Menlona Nail Design"
+                width={728}
+                height={778}
                 loading="lazy"
               />
             </a>
@@ -73,20 +72,8 @@ export default function Footer() {
         </div>
 
         <div className="footer__bottom">
-          <p>© 2026 Miu Miu Nail Design. All rights reserved. Designed by TD Transactions LLC.</p>
-          <nav className="footer__social" aria-label="Social media">
-            <span>Follow us</span>
-            <a href="https://www.facebook.com/miumiunaildesign/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
-              <img src="/icons/facebook.svg" alt="" aria-hidden="true" />
-            </a>
-            <a href="https://www.instagram.com/miumiunaildesign/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
-              <img src="/icons/instagram.svg" alt="" aria-hidden="true" />
-            </a>
-            <a href="https://www.yelp.com/biz/miu-miu-nail-design-menlo-park-2" target="_blank" rel="noopener noreferrer" aria-label="Yelp">
-              <img src="/icons/yelp.svg" alt="" aria-hidden="true" />
-            </a>
-          </nav>
-          <a href="https://miumiunaildesign.com/">miumiunaildesign.com</a>
+          <p>© 2026 Menlona Nail Design. All rights reserved. Designed by TD Transactions LLC.</p>
+          <a href="https://miumiunaildesign.com/">Menlona Nail Design</a>
         </div>
       </div>
     </footer>

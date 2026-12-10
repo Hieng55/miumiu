@@ -55,7 +55,7 @@ export default function About({
           </p>
 
           <div className="about__seal" aria-hidden="true">
-            <span>Miu Miu</span>
+            <span>Menlona</span>
             <strong>MM</strong>
             <i>Menlo Park</i>
           </div>
@@ -66,7 +66,7 @@ export default function About({
             <span className="about__eyebrow-ornament" aria-hidden="true">
               <svg viewBox="0 0 58 8"><path d="M1 4h43" /><path d="m50 1 3 3-3 3-3-3 3-3Z" /></svg>
             </span>
-            Welcome to Miu Miu
+            Welcome to Menlona
             <span className="about__eyebrow-ornament about__eyebrow-ornament--right" aria-hidden="true">
               <svg viewBox="0 0 58 8"><path d="M1 4h43" /><path d="m50 1 3 3-3 3-3-3 3-3Z" /></svg>
             </span>
@@ -82,7 +82,7 @@ export default function About({
           </p>
           <p className="about__text">
             From manicures and relaxing pedicures to artificial nails, dipping,
-            detailed finishing services, facial relaxation, and waxing, Miu Miu
+            detailed finishing services, facial relaxation, and waxing, Menlona
             Nail Design makes it easy to care for your nails and beauty needs in
             one welcoming place. We take time to understand the result you want,
             help you choose a service that fits your style, and create a calm salon
@@ -139,27 +139,6 @@ export default function About({
                 );
               })}
             </dl>
-          </div>
-
-          <div className="about__socials">
-            <div className="about__socials-copy">
-              <span>Follow our latest work</span>
-              <p>Stay connected for new nail looks, salon updates, and inspiration for your next appointment.</p>
-            </div>
-            <nav className="about__socials-links" aria-label="Social media links">
-              <a href="https://www.facebook.com/miumiunaildesign/" target="_blank" rel="noopener noreferrer">
-                <img src="/icons/facebook.svg" alt="" aria-hidden="true" />
-                <span><strong>Facebook</strong><small>News & salon updates</small></span>
-              </a>
-              <a href="https://www.instagram.com/miumiunaildesign/" target="_blank" rel="noopener noreferrer">
-                <img src="/icons/instagram.svg" alt="" aria-hidden="true" />
-                <span><strong>Instagram</strong><small>Nail looks & inspiration</small></span>
-              </a>
-              <a href="https://www.yelp.com/biz/miu-miu-nail-design-menlo-park-2" target="_blank" rel="noopener noreferrer">
-                <img src="/icons/yelp.svg" alt="" aria-hidden="true" />
-                <span><strong>Yelp</strong><small>Reviews & guest feedback</small></span>
-              </a>
-            </nav>
           </div>
 
           <div className="about__actions">

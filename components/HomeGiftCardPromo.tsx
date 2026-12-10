@@ -13,7 +13,7 @@ export default function HomeGiftCardPromo() {
             Give a little <em>moment of beauty.</em>
           </h2>
           <p className="home-gift__copy">
-            Treat someone special to time just for them. Choose a Miu Miu gift
+            Treat someone special to time just for them. Choose a Menlona gift
             card from $50 to $250, personalized with their name and ready to use
             toward any salon service.
           </p>
@@ -25,14 +25,14 @@ export default function HomeGiftCardPromo() {
           </div>
         </div>
 
-        <a className="home-gift__visual" href="/gift-cards" aria-label="Explore Miu Miu gift cards">
+        <a className="home-gift__visual" href="/gift-cards" aria-label="Explore Menlona gift cards">
           <div className="home-gift__card">
             <span className="home-gift__shine" aria-hidden="true" />
             <Image
-              src="/image/logo-miu-miu.webp"
+              src="/image/logo-menlona.png"
               alt=""
-              width={104}
-              height={108}
+              width={728}
+              height={778}
               aria-hidden="true"
             />
             <div className="home-gift__card-title">

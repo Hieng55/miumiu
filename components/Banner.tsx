@@ -8,7 +8,7 @@ const slides = [
     image: "/image/banner/banner-main.webp",
     frameImage: "/image/banner/12.png",
     alt: "Luxury white and gold manicure",
-    eyebrow: "Miu Miu Nail Design · Menlo Park",
+    eyebrow: "Menlona Nail Design · Menlo Park",
     title: "Modern Nails",
     accent: "Soft Luxury",
     description:
@@ -173,51 +173,20 @@ export default function Banner() {
         <div className="banner__contact">
           <span className="banner__contact-mark">
             <Image
-              src="/image/logo-miu-miu.webp"
+              src="/image/logo-menlona.png"
               alt=""
-              width={800}
-              height={751}
+              width={728}
+              height={778}
             />
           </span>
           <div>
-            <strong>Miu Miu Nail Design</strong>
+            <strong>Menlona Nail Design</strong>
             <a href="/contact">
               1150 El Camino Real, Menlo Park, CA 94025
             </a>
           </div>
         </div>
       </div>
-
-      <nav className="banner__social" aria-label="Social media links">
-        <span>Follow us</span>
-        <a
-          href="https://www.facebook.com/miumiunaildesign/"
-          target="_blank"
-          rel="noopener noreferrer"
-          aria-label="Facebook"
-          title="Facebook"
-        >
-          <img src="/icons/facebook.svg" alt="" aria-hidden="true" />
-        </a>
-        <a
-          href="https://www.instagram.com/miumiunaildesign/"
-          target="_blank"
-          rel="noopener noreferrer"
-          aria-label="Instagram"
-          title="Instagram"
-        >
-          <img src="/icons/instagram.svg" alt="" aria-hidden="true" />
-        </a>
-        <a
-          href="https://www.yelp.com/biz/miu-miu-nail-design-menlo-park-2"
-          target="_blank"
-          rel="noopener noreferrer"
-          aria-label="Yelp"
-          title="Yelp"
-        >
-          <img src="/icons/yelp.svg" alt="" aria-hidden="true" />
-        </a>
-      </nav>
 
       <nav className="banner__pagination" aria-label="Banner slide controls">
         <button type="button" onClick={showPrevious} aria-label="Previous slide">

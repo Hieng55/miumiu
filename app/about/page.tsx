@@ -4,7 +4,7 @@ import { createPageMetadata } from "@/lib/site";
 export const metadata = createPageMetadata({
   title: "About Our Salon",
   description:
-    "Meet Miu Miu Nail Design, explore our approach to personalized nail and beauty care, and find current salon hours in Menlo Park.",
+    "Meet Menlona Nail Design, explore our approach to personalized nail and beauty care, and find current salon hours in Menlo Park.",
   path: "/about/",
 });
 

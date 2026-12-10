@@ -32,7 +32,7 @@ export default function HomeTeamPromo() {
             <span>Waxing</span>
             <span>Facials</span>
           </div>
-          <a href="/our-team" aria-label="View all Miu Miu Nail Design team members">
+          <a href="/our-team" aria-label="View all Menlona Nail Design team members">
             View all artists <span aria-hidden="true">↗</span>
           </a>
         </div>

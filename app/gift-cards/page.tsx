@@ -4,7 +4,7 @@ import { createPageMetadata } from "@/lib/site";
 export const metadata = createPageMetadata({
   title: "Gift Cards",
   description:
-    "Give a Miu Miu Nail Design gift card for manicures, pedicures, nail enhancements, facials, and more in Menlo Park.",
+    "Give a Menlona Nail Design gift card for manicures, pedicures, nail enhancements, facials, and more in Menlo Park.",
   path: "/gift-cards/",
 });
 

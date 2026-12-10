@@ -4,7 +4,7 @@ import { createPageMetadata } from "@/lib/site";
 export const metadata = createPageMetadata({
   title: "Our Team",
   description:
-    "Meet the talented nail and beauty artists at Miu Miu Nail Design and find the specialist for your next visit in Menlo Park.",
+    "Meet the talented nail and beauty artists at Menlona Nail Design and find the specialist for your next visit in Menlo Park.",
   path: "/our-team/",
 });
 

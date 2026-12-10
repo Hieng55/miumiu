@@ -179,12 +179,12 @@ export default function GiftCardForm() {
         icon: "success",
         iconColor: "#a86f26",
         title: "Request sent!",
-        text: "Miu Miu Nail Design has received your gift card request and will contact you shortly.",
+        text: "Menlona Nail Design has received your gift card request and will contact you shortly.",
         confirmButtonText: "Done",
         confirmButtonColor: "#31241c",
         background: "#fffaf3",
         color: "#31241c",
-        customClass: { popup: "miumiu-sweet-alert" },
+        customClass: { popup: "menlona-sweet-alert" },
       });
       setDetails({ ...formDetails, amount: formattedAmount });
     } catch (error) {
@@ -196,7 +196,7 @@ export default function GiftCardForm() {
         confirmButtonColor: "#31241c",
         background: "#fffaf3",
         color: "#31241c",
-        customClass: { popup: "miumiu-sweet-alert" },
+        customClass: { popup: "menlona-sweet-alert" },
       });
     } finally {
       setIsSubmitting(false);
@@ -218,7 +218,7 @@ export default function GiftCardForm() {
           </p>
           <h1 id="gift-card-title">The gift of <em>feeling beautiful.</em></h1>
           <p className="gift-card__lead">
-            Treat someone special to time just for them. Miu Miu gift cards can be
+            Treat someone special to time just for them. Menlona gift cards can be
             used toward any salon service and never go out of style.
           </p>
         </div>
@@ -237,10 +237,10 @@ export default function GiftCardForm() {
             <div className="gift-card__preview-top">
               <span className="gift-card__preview-logo">
                 <Image
-                  src="/image/logo-miu-miu.webp"
-                  alt="Miu Miu Nail Design"
-                  width={420}
-                  height={435}
+                  src="/image/logo-menlona.png"
+                  alt="Menlona Nail Design"
+                  width={728}
+                  height={778}
                 />
               </span>
             </div>

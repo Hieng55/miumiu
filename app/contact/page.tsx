@@ -4,7 +4,7 @@ import { createPageMetadata } from "@/lib/site";
 export const metadata = createPageMetadata({
   title: "Contact & Salon Hours",
   description:
-    "Call Miu Miu Nail Design, check our opening hours, or plan a visit to 1150 El Camino Real in Menlo Park, California.",
+    "Call Menlona Nail Design, check our opening hours, or plan a visit to 1150 El Camino Real in Menlo Park, California.",
   path: "/contact/",
 });
 

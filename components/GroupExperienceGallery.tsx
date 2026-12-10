@@ -8,11 +8,11 @@ import { createPortal } from "react-dom";
 const slides = [
   {
     src: "/image/services/Festive Office Toast with Seven Women.png",
-    alt: "Guests celebrating a group occasion together at Miu Miu Nail Design",
+    alt: "Guests celebrating a group occasion together at Menlona Nail Design",
   },
   {
     src: "/image/services/Bright Holiday Pedicure Salon.png",
-    alt: "A group enjoying pedicure services together at Miu Miu Nail Design",
+    alt: "A group enjoying pedicure services together at Menlona Nail Design",
   },
 ] as const;
 
@@ -101,7 +101,7 @@ export default function GroupExperienceGallery() {
         className="services-group-carousel"
         role="region"
         aria-roledescription="carousel"
-        aria-label="Group celebrations at Miu Miu Nail Design"
+        aria-label="Group celebrations at Menlona Nail Design"
         onMouseEnter={() => setIsPaused(true)}
         onMouseLeave={() => setIsPaused(false)}
         onFocus={() => setIsPaused(true)}

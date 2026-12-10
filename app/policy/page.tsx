@@ -3,7 +3,7 @@ import { createPageMetadata } from "@/lib/site";
 export const metadata = createPageMetadata({
   title: "Salon Policy",
   description:
-    "Review Miu Miu Nail Design policies for service repairs, adjustments, salon etiquette, pricing, refunds, and gift cards.",
+    "Review Menlona Nail Design policies for service repairs, adjustments, salon etiquette, pricing, refunds, and gift cards.",
   path: "/policy/",
 });
 
@@ -12,7 +12,7 @@ const policies = [
     number: "01",
     title: "7-Day Nail Service Guarantee",
     introduction:
-      "At Miu Miu Nail Design, your satisfaction is important to us. If you experience lifting, chipping, cracking, or a broken nail, please contact us within 7 days of your original service, and we’ll be happy to assist with a repair.",
+      "At Menlona Nail Design, your satisfaction is important to us. If you experience lifting, chipping, cracking, or a broken nail, please contact us within 7 days of your original service, and we’ll be happy to assist with a repair.",
     items: [
       {
         label: "Repairs only",
@@ -78,7 +78,7 @@ export default function PolicyPage() {
   return (
     <main id="main-content" className="policy-page">
       <header className="policy-hero">
-        <p className="policy-hero__eyebrow">Miu Miu Nail Design</p>
+        <p className="policy-hero__eyebrow">Menlona Nail Design</p>
         <h1>Salon <em>Policy</em></h1>
         <p>
           Clear expectations help us provide every guest with thoughtful service,

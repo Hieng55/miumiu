@@ -6752,7 +6752,7 @@ a {
 }
 
 .footer::before {
-  content: "MIU MIU";
+  content: "MENLONA";
   position: absolute;
   right: -22px;
   bottom: 48px;
@@ -8559,26 +8559,26 @@ a {
 .gift-card__confirmation-actions svg { width: 17px; height: 17px; }
 .gift-card__confirmation > button { margin-top: 22px; border: 0; border-bottom: 1px solid currentColor; background: transparent; color: var(--gold); cursor: pointer; font: 500 11px var(--font-jost), sans-serif; letter-spacing: 0.1em; text-transform: uppercase; }
 
-.miumiu-sweet-alert {
+.menlona-sweet-alert {
   border: 1px solid rgba(168, 111, 38, 0.2);
   border-radius: 28px !important;
   box-shadow: 0 30px 80px rgba(74, 50, 33, 0.2) !important;
   font-family: var(--font-jost), sans-serif;
 }
 
-.miumiu-sweet-alert .swal2-title {
+.menlona-sweet-alert .swal2-title {
   font-family: var(--font-forum), serif;
   font-size: 38px;
   font-weight: 400;
 }
 
-.miumiu-sweet-alert .swal2-html-container {
+.menlona-sweet-alert .swal2-html-container {
   color: var(--muted-brown);
   font-size: 15px;
   line-height: 1.6;
 }
 
-.miumiu-sweet-alert .swal2-confirm {
+.menlona-sweet-alert .swal2-confirm {
   min-width: 145px;
   min-height: 48px;
   border-radius: 999px;

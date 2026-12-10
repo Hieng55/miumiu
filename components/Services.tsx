@@ -71,7 +71,7 @@ export default function Services() {
             <h2 id="services-title">Our service <em>categories.</em></h2>
           </div>
           <p className="services__intro">
-            Explore the main beauty and nail care categories available at Miu Miu
+            Explore the main beauty and nail care categories available at Menlona
             Nail Design, each delivered with thoughtful attention to detail.
           </p>
         </header>

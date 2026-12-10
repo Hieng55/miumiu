@@ -6,7 +6,7 @@ import { useCallback, useEffect, useState } from "react";
 const galleryImages = Array.from({ length: 10 }, (_, index) => ({
   src: `/image/gallery/gallery-${String(index + 1).padStart(2, "0")}.webp`,
   thumbnail: `/image/gallery/thumb-gallery-${String(index + 1).padStart(2, "0")}.webp`,
-  alt: `Miu Miu Nail Design gallery look ${index + 1}`,
+  alt: `Menlona Nail Design gallery look ${index + 1}`,
 }));
 
 export default function Gallery({ headingLevel = "h2" }: { headingLevel?: "h1" | "h2" }) {
@@ -63,7 +63,7 @@ export default function Gallery({ headingLevel = "h2" }: { headingLevel?: "h1" |
           </p>
           <Heading id="gallery-title">Details worth <em>showing off.</em></Heading>
           <p>
-            Explore a selection of looks created at Miu Miu Nail Design. Select any
+            Explore a selection of looks created at Menlona Nail Design. Select any
             image to view the full gallery.
           </p>
         </header>

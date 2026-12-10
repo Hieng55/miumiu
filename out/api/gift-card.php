@@ -75,7 +75,7 @@ if (!in_array($amount, [50, 100, 150, 200, 250], true)) {
 }
 
 // Lightweight protection against repeated submissions from the same IP.
-$rateKey = hash('sha256', ($_SERVER['REMOTE_ADDR'] ?? 'unknown') . '|miumiu-gift-card');
+$rateKey = hash('sha256', ($_SERVER['REMOTE_ADDR'] ?? 'unknown') . '|menlona-gift-card');
 $rateFile = rtrim(sys_get_temp_dir(), DIRECTORY_SEPARATOR) . DIRECTORY_SEPARATOR . $rateKey;
 if (is_file($rateFile) && (time() - (int) filemtime($rateFile)) < 10) {
     respond(429, 'Please wait a moment before sending another request.');
@@ -93,7 +93,7 @@ if (($botToken === '' || $chatId === '') && is_file($configPath)) {
 }
 
 if ($botToken === '' || $chatId === '') {
-    error_log('Miu Miu gift card: Telegram credentials are not configured.');
+    error_log('Menlona gift card: Telegram credentials are not configured.');
     respond(503, 'Gift card notifications are being configured. Please call the salon for now.');
 }
 
@@ -160,7 +160,7 @@ if (function_exists('curl_init')) {
 
 $telegramResult = is_string($telegramResponse) ? json_decode($telegramResponse, true) : null;
 if ($curlError !== '' || $httpStatus < 200 || $httpStatus >= 300 || !is_array($telegramResult) || ($telegramResult['ok'] ?? false) !== true) {
-    error_log('Miu Miu gift card Telegram error: HTTP ' . $httpStatus . ' ' . $curlError);
+    error_log('Menlona gift card Telegram error: HTTP ' . $httpStatus . ' ' . $curlError);
     respond(502, 'We could not notify the salon. Please call us or try again.');
 }
 

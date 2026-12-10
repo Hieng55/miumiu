@@ -24,7 +24,7 @@ const jost = Jost({
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
   title: {
-    default: "Miu Miu Nail Design | Nail Salon in Menlo Park",
+    default: "Menlona Nail Design | Nail Salon in Menlo Park",
     template: `%s | ${siteConfig.name}`,
   },
   description: siteConfig.description,
@@ -39,23 +39,23 @@ export const metadata: Metadata = {
   },
   icons: {
     icon: [{ url: siteConfig.logo, type: "image/webp" }],
-    apple: [{ url: "/image/logo-miu-miu.png", type: "image/png" }],
+    apple: [{ url: siteConfig.logo, type: "image/png" }],
   },
   openGraph: {
     type: "website",
     locale: "en_US",
     url: "/",
     siteName: siteConfig.name,
-    title: "Miu Miu Nail Design | Nail Salon in Menlo Park",
+    title: "Menlona Nail Design | Nail Salon in Menlo Park",
     description: siteConfig.description,
     images: [{
       url: siteConfig.socialImage,
-      alt: "A manicure created at Miu Miu Nail Design",
+      alt: "A manicure created at Menlona Nail Design",
     }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Miu Miu Nail Design | Nail Salon in Menlo Park",
+    title: "Menlona Nail Design | Nail Salon in Menlo Park",
     description: siteConfig.description,
     images: [siteConfig.socialImage],
   },

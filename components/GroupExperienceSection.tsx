@@ -7,7 +7,7 @@ export default function GroupExperienceSection() {
         <p>Celebrate together</p>
         <h2 id="services-group-experience-title">An elegant experience, <em>made for your group.</em></h2>
         <div className="services-group-experience__text">
-          <p>At <strong>Miu Miu Nail Design</strong>, we are delighted to accommodate group reservations for corporate events, birthday celebrations, bridal parties, and other special occasions. For your added comfort and convenience, we are also pleased to offer in-home nail services.</p>
+          <p>At <strong>Menlona Nail Design</strong>, we are delighted to accommodate group reservations for corporate events, birthday celebrations, bridal parties, and other special occasions. For your added comfort and convenience, we are also pleased to offer in-home nail services.</p>
           <p>We kindly invite you to contact us in advance to arrange your preferred date and time, allowing us to thoughtfully prepare an elegant, relaxing, and memorable experience for you and your esteemed guests.</p>
         </div>
         <a href="/contact">

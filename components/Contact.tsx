@@ -17,7 +17,7 @@ export default function Contact({
             <span className="contact__eyebrow-ornament" aria-hidden="true">
               <svg viewBox="0 0 58 8"><path d="M1 4h43" /><path d="m50 1 3 3-3 3-3-3 3-3Z" /></svg>
             </span>
-            Visit Miu Miu
+            Visit Menlona
             <span className="contact__eyebrow-ornament contact__eyebrow-ornament--right" aria-hidden="true">
               <svg viewBox="0 0 58 8"><path d="M1 4h43" /><path d="m50 1 3 3-3 3-3-3 3-3Z" /></svg>
             </span>
@@ -25,7 +25,7 @@ export default function Contact({
 
           <Heading id="contact-title">Come in.<em>Leave glowing.</em></Heading>
           <p className="contact__intro">
-            We would love to welcome you to Miu Miu Nail Design. Call to reserve
+            We would love to welcome you to Menlona Nail Design. Call to reserve
             your appointment or visit us in the heart of Menlo Park.
           </p>
 
@@ -65,20 +65,6 @@ export default function Contact({
             )}
           </div>
 
-          <div className="contact__social">
-            <span>Follow our latest work</span>
-            <nav aria-label="Social media links">
-              <a href="https://www.facebook.com/miumiunaildesign/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
-                <img src="/icons/facebook.svg" alt="" aria-hidden="true" />
-              </a>
-              <a href="https://www.instagram.com/miumiunaildesign/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
-                <img src="/icons/instagram.svg" alt="" aria-hidden="true" />
-              </a>
-              <a href="https://www.yelp.com/biz/miu-miu-nail-design-menlo-park-2" target="_blank" rel="noopener noreferrer" aria-label="Yelp">
-                <img src="/icons/yelp.svg" alt="" aria-hidden="true" />
-              </a>
-            </nav>
-          </div>
         </div>
 
         <address className="contact__map-wrap contact__location-card" id="location">
@@ -93,7 +79,7 @@ export default function Contact({
             href="https://maps.google.com/?cid=18252151764535503993"
             target="_blank"
             rel="noopener noreferrer"
-            aria-label="Open Miu Miu Nail Design in Google Maps"
+            aria-label="Open Menlona Nail Design in Google Maps"
           >
             <img src="/icons/google-maps.svg" alt="" aria-hidden="true" />
             <span><small>Google Maps</small><strong>Get directions</strong></span>
