@@ -63,6 +63,7 @@ export default function Header() {
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const hasSolidBackground = normalizedPathname !== "/" || isScrolled;
+  const showGoldLogo = normalizedPathname === "/" && !isScrolled && !isMenuOpen;
   const activeAppTab = appLinks.findIndex(
     (link) => link.href.startsWith("/") && normalizedPathname === link.href,
   );
@@ -124,13 +125,27 @@ export default function Header() {
           ))}
         </nav>
 
-        <Link className="brand" href="/" aria-label="Menlona Nail Design home">
+        <Link
+          className={`brand${showGoldLogo ? " shows-gold-logo" : ""}`}
+          href="/"
+          aria-label="Menlona Nail Design home"
+        >
           <Image
-              src="/image/logo-menlona.png"
+            className="brand__logo brand__logo--original"
+            src="/image/logo-menlona.png"
             alt="Menlona Nail Design"
             width={728}
             height={778}
             priority
+          />
+          <Image
+            className="brand__logo brand__logo--gold"
+            src="/image/logo-menlona-gold.png"
+            alt=""
+            width={1240}
+            height={1240}
+            priority
+            aria-hidden="true"
           />
         </Link>
 

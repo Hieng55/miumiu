@@ -111,11 +111,23 @@ a {
 }
 
 .brand img {
+  position: absolute;
+  inset: 0;
   display: block;
   width: 100%;
   height: 100%;
   object-fit: contain;
   filter: drop-shadow(0 4px 9px rgba(119, 73, 20, 0.13));
+  transition: opacity 300ms ease;
+}
+
+.brand__logo--gold,
+.brand.shows-gold-logo .brand__logo--original {
+  opacity: 0;
+}
+
+.brand.shows-gold-logo .brand__logo--gold {
+  opacity: 1;
 }
 
 .is-scrolled .brand {
