@@ -153,6 +153,7 @@ const sourceCategories: readonly ServiceCategory[] = [
           { name: "Lips", card: "$15.38+", cash: "$15+" },
           { name: "Under Arms", card: "$20.50+", cash: "$20+" },
           { name: "Chin", card: "$15.38+", cash: "$15+" },
+          { name: "Back Waxing", card: "$35.87", cash: "$35" },
           { name: "Legs", card: "$60.50+", cash: "$60+" },
           { name: "Upper Legs", card: "$35.88+", cash: "$35+" },
           { name: "Lower Legs", card: "$30.75+", cash: "$30+" },
